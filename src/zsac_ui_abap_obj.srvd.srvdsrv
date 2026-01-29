@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition for ABAP Object'
+define service Zsac_ui_abap_obj {
+  expose ZSAC_CE_R_ABAP_OBJ as ABAPObjectDirectory;
+}
